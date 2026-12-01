@@ -76,3 +76,10 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: 
 .footer-nav { display: flex; justify-content: space-between; margin-top: 18px; }
 .hidden { visibility: hidden; }
 @media (max-width: 780px) { .stepper { grid-template-columns: repeat(3, 1fr); } .eb-grid, .tr-layout { grid-template-columns: 1fr; } }
+
+.lang-switch { display: inline-flex; gap: 6px; align-items: center; }
+.lang-btn {
+  background: var(--card); border: 1px solid var(--border); color: var(--muted);
+  border-radius: 6px; padding: 4px 10px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+}
+.lang-btn.active { background: var(--crab); color: #fff; border-color: var(--crab); }
