@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>GiroCrab für Android – Banking-App (Alpha)</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="GiroCrab für Android: Jetpack-Compose-App auf demselben Rust-Kern wie die Mac-App, mit biometrischer Entsperrung über den Android Keystore. Frühe Alpha-Version als APK.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://girocrab.de/android.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="GiroCrab">
+<meta property="og:title" content="GiroCrab für Android – Banking-App (Alpha)">
+<meta property="og:description" content="GiroCrab für Android: Jetpack-Compose-App auf demselben Rust-Kern wie die Mac-App, mit biometrischer Entsperrung über den Android Keystore. Frühe Alpha-Version als APK.">
+<meta property="og:url" content="https://girocrab.de/android.html">
+<meta property="og:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="img/favicon.png" alt="" width="24" height="24">GiroCrab</a>
+<nav><a href="/">Start</a><a href="/#sicherheit">Sicherheit</a><a href="/#neu">Neu</a><a href="/#banken">Banken</a><a href="/#mitbauen">Mitbauen</a><a href="/#faq">FAQ</a><a href="presse.html">Presse</a><a class="gh" href="https://github.com/GiroCrab/GiroCrab" rel="noopener">GitHub<span class="gh-badge">Open Source · GPL-3.0</span></a></nav></div></header>
+<nav class="platform-nav" aria-label="Plattformen"><div class="wrap"><a href="macos.html">macOS</a><a href="iphone.html">iPhone &amp; iPad</a><a href="windows.html">Windows</a><a href="linux.html">Linux</a><a href="android.html" aria-current="page">Android</a></div></nav>
+<main>
+<section class="platform-hero"><div class="wrap">
+<span class="eyebrow">Android · Alpha</span>
+<h1>GiroCrab für Android</h1>
+<p class="tagline">Eine native Jetpack-Compose-App auf demselben Rust-Kern: Buchungen, Konten, Analysen und Zahlungen – entsperrt per Fingerabdruck oder Gesichtserkennung.</p>
+<p class="alpha-note">🧪 <strong>Frühes Alpha-Stadium:</strong> Vorab-Build zum Ausprobieren, idealerweise im Demo-Modus. Der Funktionsumfang ist noch nicht auf dem Stand von macOS und iOS.</p>
+<div class="cta">
+<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-Android-alpha.apk" title="Android APK (frühes Alpha-Stadium)"><img src="img/download-android-alpha.svg" alt="Für Android laden (Alpha – Frühe Vorschau)" width="260" height="56"></a>
+</div>
+<p class="cta-hint">Die APK wird direkt installiert („Installation aus unbekannten Quellen“ für den Browser erlauben).</p>
+<div class="phone-row">
+<figure><img src="img/screenshots/android-transactions.png" alt="GiroCrab für Android – Umsätze aller Konten (Demo-Daten)" width="540" height="960" fetchpriority="high"><figcaption>Umsätze</figcaption></figure>
+<figure><img src="img/screenshots/android-analytics.png" alt="GiroCrab für Android – Einnahmen und Ausgaben (Demo-Daten)" width="540" height="960"><figcaption>Analysen</figcaption></figure>
+</div>
+<p class="note">Alle Screenshots zeigen erfundene Demo-Daten.</p>
+</div></section><section id="features"><div class="wrap">
+<h2>Funktionen unter Android</h2>
+<div class="grid">
+<div class="card"><h3>🧪 Demo-Bank</h3><p>„Demo-Bank ausprobieren“ startet mit erfundenen Konten – ganz ohne echte Bankdaten.</p></div>
+<div class="card"><h3>💾 Desktop-Sicherung einspielen</h3><p>Die App übernimmt deinen Tresor aus einer passwortgeschützten Sicherung der Desktop-App.</p></div>
+<div class="card"><h3>🔐 Biometrische Entsperrung</h3><p>Der Tresor-Schlüssel liegt im Android Keystore und wird per Fingerabdruck oder Gesichtserkennung freigegeben.</p></div>
+<div class="card"><h3>🗂️ Kategorien, Tags &amp; Regeln</h3><p>Kategorie, Notiz, Geprüft-Häkchen und Tags ändern – alles über den gemeinsamen Kern.</p></div>
+<div class="card"><h3>💸 Überweisungen</h3><p>SEPA-Überweisungen mit Push-Freigabe, photoTAN und Empfängerprüfung.</p></div>
+<div class="card"><h3>📊 Analysen</h3><p>Einnahmen, Ausgaben und Netto über 3, 6 oder 12 Monate, Ausgaben nach Kategorie.</p></div>
+</div>
+</div></section><section><div class="wrap">
+<h2>Installation &amp; Systemanforderungen</h2>
+<ul class="req">
+<li><strong>System:</strong> Android 8.0 oder neuer</li>
+<li><strong>Installation:</strong> APK aus dem Release herunterladen und installieren</li>
+<li><strong>Updates:</strong> neue APK über die vorhandene installieren</li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>Weiter</h2>
+<div class="links">
+<a href="/#banken">Unterstützte Banken</a>
+<a href="/#sicherheit">Sicherheit &amp; Datenschutz</a>
+<a href="/#faq">Häufige Fragen</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases">Alle Releases</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="presse.html">Presse</a></div>
+<div>Keine Cookies · kein Tracking · keine externen Ressourcen</div>
+<div>Genannte Marken von Banken und Zahlungsdiensten gehören ihren jeweiligen Inhabern. GiroCrab ist unabhängig von diesen Anbietern.</div>
+</div></footer>
+</body>
+</html>
