@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>GiroCrab für macOS – native Banking-App für den Mac</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="GiroCrab für macOS: native SwiftUI-Banking-App für Apple Silicon, von Apple notarisiert, mit FinTS/HBCI, PSD2, SEPA-Überweisungen und verschlüsseltem Tresor. Kostenlos und quelloffen.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://girocrab.de/macos.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="GiroCrab">
+<meta property="og:title" content="GiroCrab für macOS – native Banking-App für den Mac">
+<meta property="og:description" content="GiroCrab für macOS: native SwiftUI-Banking-App für Apple Silicon, von Apple notarisiert, mit FinTS/HBCI, PSD2, SEPA-Überweisungen und verschlüsseltem Tresor. Kostenlos und quelloffen.">
+<meta property="og:url" content="https://girocrab.de/macos.html">
+<meta property="og:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="radio" name="mode" id="m-light" class="mode-radio" aria-label="Hellmodus">
+<input type="radio" name="mode" id="m-dark" class="mode-radio" aria-label="Dunkelmodus">
+<header><div class="wrap"><a class="brand" href="/"><img src="img/favicon.png" alt="" width="24" height="24">GiroCrab</a>
+<nav><a href="/">Start</a><a href="/#sicherheit">Sicherheit</a><a href="/#neu">Neu</a><a href="/#banken">Banken</a><a href="/#mitbauen">Mitbauen</a><a href="/#faq">FAQ</a><a href="presse.html">Presse</a><a class="gh" href="https://github.com/GiroCrab/GiroCrab" rel="noopener">GitHub<span class="gh-badge">Open Source · GPL-3.0</span></a></nav>
+<div class="mode-switch" role="group" aria-label="Darstellung der Vorschau"><label for="m-light">☀︎ Hell</label><label for="m-dark">☾ Dunkel</label></div></div></header>
+<nav class="platform-nav" aria-label="Plattformen"><div class="wrap"><a href="macos.html" aria-current="page">macOS</a><a href="iphone.html">iPhone &amp; iPad</a><a href="windows.html">Windows</a><a href="linux.html">Linux</a><a href="android.html">Android</a></div></nav>
+<main>
+<section class="platform-hero"><div class="wrap">
+<span class="eyebrow">macOS · Stabil</span>
+<h1>GiroCrab für macOS</h1>
+<p class="tagline">Die vollständigste Version von GiroCrab: native SwiftUI-Oberfläche, Rust-Kern, von Apple notarisiert und mit automatischen Updates.</p>
+<div class="cta">
+<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-macOS-arm64.dmg"><img src="img/download-macos.svg" alt="Für macOS laden – v0.9.2 · Apple Silicon (.dmg)" width="260" height="56"></a>
+</div>
+<div class="brew-pill"><span class="brew-label">Homebrew</span><code>brew tap girocrab/tap && brew install --cask girocrab/tap/girocrab</code><button type="button" class="copy-btn" data-copy="brew tap girocrab/tap && brew install --cask girocrab/tap/girocrab" aria-label="Homebrew-Befehl kopieren">Kopieren</button></div>
+<ul class="trust"><li>✓ Apple notarisiert</li><li>✓ Automatische Updates</li><li>✓ SQLCipher-verschlüsselt</li><li>✓ Open Source GPLv3</li></ul>
+<div class="showcase-wrap">
+<div class="showcase">
+<img class="shot-light" src="img/screenshots/overview.png" alt="GiroCrab für macOS – Übersicht mit Konten und Kategorien (Hellmodus, Demo-Daten)" width="2200" height="1314" fetchpriority="high">
+<img class="shot-dark" src="img/screenshots/overview-dark.png" alt="GiroCrab für macOS – Übersicht mit Konten und Kategorien (Dunkelmodus, Demo-Daten)" width="2200" height="1314">
+</div>
+</div>
+<p class="note">Oben rechts zwischen Hell- und Dunkelmodus wechseln · Alle Screenshots zeigen erfundene Demo-Daten.</p>
+</div></section>
+<section id="features"><div class="wrap">
+<h2>Funktionen auf dem Mac</h2>
+<div class="feature">
+<div class="text">
+<h3>Direktes FinTS-Banking &amp; Broker-Anbindung</h3>
+<p>GiroCrab verbindet sich direkt von deinem Mac mit deiner Bank – per HBCI/FinTS 3.0 und nativen Konnektoren, ohne fremde Server dazwischen.</p>
+<ul>
+<li>PIN/TAN-Verfahren inkl. App-Freigabe (PushTAN, SecureGo plus), ChipTAN und photoTAN</li>
+<li>SEPA-Überweisungen mit IBAN-Prüfung, Empfängervorschlägen und sofort vorgemerkter Buchung</li>
+<li>Umsätze per CAMT und MT940 sowie direkte Anbindungen für Broker, Kreditkarten und PSD2-Banken</li>
+</ul>
+</div>
+<img src="img/screenshots/sepa-transfer.png" alt="Neue SEPA-Überweisung in GiroCrab für macOS mit geprüfter IBAN (Demo-Daten)" width="1120" height="1094" loading="lazy">
+</div>
+<div class="feature flip">
+<div class="text">
+<h3>Inspektor &amp; Händler-Erkennung</h3>
+<p>Jede Buchung zeigt im Inspektor Details, Kategorie, Notiz und Händler-Historie.</p>
+<ul>
+<li>Notizen direkt per Doppelklick oder Return bearbeiten</li>
+<li>Regeln und automatische Kategorisierung samt Händler-Erkennung</li>
+<li>Händler-Logos nur per Opt-in – ohne Zustimmung bleibt alles lokal</li>
+</ul>
+</div>
+<img src="img/screenshots/analytics-or-inspector.png" alt="Inspektor mit Buchungsdetails und Händler-Logo in GiroCrab für macOS (Demo-Daten)" width="2940" height="1698" loading="lazy">
+</div>
+<div class="feature">
+<div class="text">
+<h3>Kredite, Vermögen &amp; Auswertungen</h3>
+<p>Ordnung in Umsätzen, Kategorien und Krediten – inklusive Datenübernahme aus unterstützten Exportdateien und Datenbanken (nur lesend, ohne Duplikate).</p>
+<ul>
+<li>Kreditverlauf mit Tilgungsbalken und verknüpften Raten</li>
+<li>Vermögen, Depots und Sachwerte an einem Ort</li>
+<li>Cashflow, Monatsbudgets und Fixkosten</li>
+</ul>
+</div>
+<img src="img/screenshots/loan-progress.png" alt="Immobilien-Darlehen mit Tilgungsbalken in GiroCrab für macOS (Demo-Daten)" width="2940" height="1698" loading="lazy">
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Systemanforderungen</h2>
+<ul class="req">
+<li><strong>System:</strong> macOS 14 Sonoma oder neuer</li>
+<li><strong>Prozessor:</strong> Apple Silicon (M1 und neuer) für die notarisierten Release-Builds; für Intel-Macs lässt sich GiroCrab aus dem Quellcode bauen</li>
+<li><strong>Installation:</strong> DMG öffnen und GiroCrab.app in den Programme-Ordner ziehen, oder per Homebrew</li>
+<li><strong>Updates:</strong> automatisch in der App</li>
+<li><strong>Schlüssel:</strong> Der Tresor-Schlüssel liegt im macOS-Schlüsselbund</li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>Weiter</h2>
+<div class="links">
+<a href="/#banken">Unterstützte Banken</a>
+<a href="/#sicherheit">Sicherheit &amp; Datenschutz</a>
+<a href="/#faq">Häufige Fragen</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases">Alle Releases</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="presse.html">Presse</a></div>
+<div>Keine Cookies · kein Tracking · keine externen Ressourcen</div>
+<div>Genannte Marken von Banken und Zahlungsdiensten gehören ihren jeweiligen Inhabern. GiroCrab ist unabhängig von diesen Anbietern.</div>
+</div></footer>
+<script src="js/copy.js" defer></script>
+</body>
+</html>
