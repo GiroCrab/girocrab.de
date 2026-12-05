@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>GiroCrab für Linux – Banking-App mit Qt 6 (Alpha)</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="GiroCrab für Linux: native Qt-6/QML-Banking-App auf demselben Rust-Kern wie die Mac-App, als .deb und Flatpak. FinTS/HBCI, PSD2, Überweisungen, Belege und verschlüsselter Tresor.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://girocrab.de/linux.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="GiroCrab">
+<meta property="og:title" content="GiroCrab für Linux – Banking-App mit Qt 6 (Alpha)">
+<meta property="og:description" content="GiroCrab für Linux: native Qt-6/QML-Banking-App auf demselben Rust-Kern wie die Mac-App, als .deb und Flatpak. FinTS/HBCI, PSD2, Überweisungen, Belege und verschlüsselter Tresor.">
+<meta property="og:url" content="https://girocrab.de/linux.html">
+<meta property="og:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="img/favicon.png" alt="" width="24" height="24">GiroCrab</a>
+<nav><a href="/">Start</a><a href="/#sicherheit">Sicherheit</a><a href="/#neu">Neu</a><a href="/#banken">Banken</a><a href="/#mitbauen">Mitbauen</a><a href="/#faq">FAQ</a><a href="presse.html">Presse</a><a class="gh" href="https://github.com/GiroCrab/GiroCrab" rel="noopener">GitHub<span class="gh-badge">Open Source · GPL-3.0</span></a></nav></div></header>
+<nav class="platform-nav" aria-label="Plattformen"><div class="wrap"><a href="macos.html">macOS</a><a href="iphone.html">iPhone &amp; iPad</a><a href="windows.html">Windows</a><a href="linux.html" aria-current="page">Linux</a><a href="android.html">Android</a></div></nav>
+<main>
+<section class="platform-hero"><div class="wrap">
+<span class="eyebrow">Linux · Alpha</span>
+<h1>GiroCrab für Linux</h1>
+<p class="tagline">Eine native Qt-6/QML-Oberfläche, die die Mac-App Ansicht für Ansicht nachbildet – mit Schlüssel im Secret Service, Belegen, Texterkennung und Befehlspalette.</p>
+<p class="alpha-note">🧪 <strong>Frühes Alpha-Stadium:</strong> Vorab-Build zum Ausprobieren, idealerweise im Demo-Modus. Der Funktionsumfang ist noch nicht auf dem Stand von macOS und iOS.</p>
+<div class="cta">
+<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest"><img src="img/download-linux-alpha.svg" alt="Für Linux laden (.deb &amp; .flatpak – Releases)" width="260" height="56"></a>
+</div>
+<div class="dl-list">
+<a href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/girocrab-linux-x86_64.flatpak">Flatpak x86_64</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/girocrab-linux-aarch64.flatpak">Flatpak aarch64</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases/latest">.deb (amd64 / arm64)</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/SHA256SUMS-linux.txt">Prüfsummen</a>
+</div>
+<img class="shot shot-desktop" src="img/screenshots/linux-overview.png" alt="GiroCrab für Linux – Hauptfenster mit Übersicht, Cashflow und Inspektor (Demo-Daten)" width="1280" height="820" fetchpriority="high">
+<p class="shot-caption">Hauptfenster mit Übersicht, Cashflow, Monatsbudgets und Inspektor · erfundene Demo-Daten.</p>
+</div></section>
+<section id="features"><div class="wrap">
+<h2>Funktionen unter Linux</h2>
+<div class="feature">
+<div class="text">
+<h3>Überweisen mit PIN/TAN</h3>
+<p>SEPA-Überweisungen mit IBAN-Prüfung, Vorlagen und Echtzeit- oder Terminüberweisung – Rechnungen lassen sich per Drag &amp; Drop oder aus der Zwischenablage übernehmen.</p>
+<ul>
+<li>FinTS/HBCI mit PushTAN, chipTAN und photoTAN</li>
+<li>PSD2-Zugänge und Web-Logins über QtWebEngine</li>
+<li>Abrufintervall je Bankzugang und Abruf im Hintergrund</li>
+</ul>
+</div>
+<img src="img/screenshots/linux-transfer.png" alt="Neue Überweisung in GiroCrab für Linux (Demo-Daten)" width="1280" height="820" loading="lazy">
+</div>
+<div class="feature flip">
+<div class="text">
+<h3>Schnell per Tastatur</h3>
+<p>Die Befehlspalette (Strg+K) springt zu Konten, Ansichten und Aktionen.</p>
+<ul>
+<li>Belege &amp; PostBox mit PDF-Vorschau</li>
+<li>Texterkennung für fotografierte Kassenbons (optional mit Tesseract)</li>
+<li>Vermögen nach Liquiditätsgrad und Wertverlauf der Depots</li>
+<li>Privatmodus und Drucken mit Vorschau</li>
+</ul>
+</div>
+<img src="img/screenshots/linux-command-palette.png" alt="Befehlspalette in GiroCrab für Linux (Demo-Daten)" width="1280" height="820" loading="lazy">
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Installation &amp; Systemanforderungen</h2>
+<ul class="req">
+<li><strong>Debian, Ubuntu, Kubuntu:</strong> .deb-Paket für amd64 oder arm64 aus dem Release, z.&nbsp;B. <code>sudo apt install ./girocrab_0.9.2_amd64.deb</code></li>
+<li><strong>Fedora, openSUSE, Arch u.&nbsp;a.:</strong> Flatpak für x86_64 oder aarch64: <code>flatpak install --user girocrab-linux-x86_64.flatpak</code></li>
+<li><strong>Oberfläche:</strong> Qt 6 mit Kirigami/Breeze-Icons; das Flatpak bringt alles mit</li>
+<li><strong>Schlüssel:</strong> Der Tresor-Schlüssel liegt im Schlüsselbund des Systems (Secret Service)</li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>Weiter</h2>
+<div class="links">
+<a href="/#banken">Unterstützte Banken</a>
+<a href="/#sicherheit">Sicherheit &amp; Datenschutz</a>
+<a href="/#faq">Häufige Fragen</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases">Alle Releases</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="presse.html">Presse</a></div>
+<div>Keine Cookies · kein Tracking · keine externen Ressourcen</div>
+<div>Genannte Marken von Banken und Zahlungsdiensten gehören ihren jeweiligen Inhabern. GiroCrab ist unabhängig von diesen Anbietern.</div>
+</div></footer>
+</body>
+</html>

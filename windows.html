@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>GiroCrab für Windows – Banking-App (Alpha)</title>
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<meta name="description" content="GiroCrab für Windows 10 und 11: Banking-App auf demselben Rust-Kern wie die Mac-App, mit FinTS/HBCI, PSD2, Datei-Import und verschlüsseltem Tresor. Frühe Alpha-Version.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://girocrab.de/windows.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="GiroCrab">
+<meta property="og:title" content="GiroCrab für Windows – Banking-App (Alpha)">
+<meta property="og:description" content="GiroCrab für Windows 10 und 11: Banking-App auf demselben Rust-Kern wie die Mac-App, mit FinTS/HBCI, PSD2, Datei-Import und verschlüsseltem Tresor. Frühe Alpha-Version.">
+<meta property="og:url" content="https://girocrab.de/windows.html">
+<meta property="og:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://girocrab.de/og-logo-v2.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img src="img/favicon.png" alt="" width="24" height="24">GiroCrab</a>
+<nav><a href="/">Start</a><a href="/#sicherheit">Sicherheit</a><a href="/#neu">Neu</a><a href="/#banken">Banken</a><a href="/#mitbauen">Mitbauen</a><a href="/#faq">FAQ</a><a href="presse.html">Presse</a><a class="gh" href="https://github.com/GiroCrab/GiroCrab" rel="noopener">GitHub<span class="gh-badge">Open Source · GPL-3.0</span></a></nav></div></header>
+<nav class="platform-nav" aria-label="Plattformen"><div class="wrap"><a href="macos.html">macOS</a><a href="iphone.html">iPhone &amp; iPad</a><a href="windows.html" aria-current="page">Windows</a><a href="linux.html">Linux</a><a href="android.html">Android</a></div></nav>
+<main>
+<section class="platform-hero"><div class="wrap">
+<span class="eyebrow">Windows · Alpha</span>
+<h1>GiroCrab für Windows</h1>
+<p class="tagline">Eine eigenständige Windows-Oberfläche (Rust + Slint) auf demselben Kern wie die Mac-App – mit verschlüsseltem Tresor und Schlüssel in der Windows-Anmeldeinformationsverwaltung.</p>
+<p class="alpha-note">🧪 <strong>Frühes Alpha-Stadium:</strong> Vorab-Build zum Ausprobieren, idealerweise im Demo-Modus. Der Funktionsumfang ist noch nicht auf dem Stand von macOS und iOS.</p>
+<div class="cta">
+<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/girocrab-windows-x86_64-setup.exe" title="Windows x64 Installer (frühes Alpha-Stadium)"><img src="img/download-windows-alpha.svg" alt="Für Windows laden (Alpha – Frühe Vorschau)" width="260" height="56"></a>
+</div>
+<div class="dl-list">
+<a href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/girocrab-windows-x86_64.zip">Portable Version (.zip)</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/SHA256SUMS.txt">Prüfsummen (SHA256SUMS.txt)</a>
+</div>
+<img class="shot shot-desktop" src="img/screenshots/windows-overview.png" alt="GiroCrab für Windows – Hauptfenster mit Konten, Buchungsliste und Kategorien (Demo-Daten)" width="1600" height="922" fetchpriority="high">
+<p class="shot-caption">Hauptfenster mit Seitenleiste, Buchungsliste und Kategorie-Auswahl · erfundene Demo-Daten.</p>
+</div></section><section id="features"><div class="wrap">
+<h2>Funktionen unter Windows</h2>
+<div class="grid">
+<div class="card"><h3>🏦 FinTS/HBCI</h3><p>Bank über Namen oder BLZ suchen, Zugangskennung eingeben. PIN und TAN werden beim Abruf abgefragt (Push-TAN, chipTAN, photoTAN).</p></div>
+<div class="card"><h3>🌐 PSD2 über den Browser</h3><p>Die Bank öffnet sich im Standardbrowser, die Rückleitung wird in den Dialog eingefügt.</p></div>
+<div class="card"><h3>📥 Import</h3><p>Umsatzdateien (CSV, XML/CAMT, MT940) über „Importieren …“ oder Strg+I.</p></div>
+<div class="card"><h3>🗂️ Konten &amp; Kategorien</h3><p>Konten ohne Bankanbindung anlegen, Kategorien zuweisen, Regeln anwenden, Buchungen aufteilen.</p></div>
+<div class="card"><h3>🔒 Tresor</h3><p>SQLCipher-verschlüsselte Datei unter %LOCALAPPDATA%\GiroCrab; PIN und TAN werden nie gespeichert.</p></div>
+<div class="card"><h3>🧪 Demo-Modus</h3><p>Fiktive Konten ohne Netzwerk – ideal zum gefahrlosen Ausprobieren.</p></div>
+</div>
+</div></section><section><div class="wrap">
+<h2>Installation &amp; Systemanforderungen</h2>
+<ul class="req">
+<li><strong>System:</strong> Windows 10 oder 11, 64-Bit (x64)</li>
+<li><strong>Installer:</strong> installiert ohne Administratorrechte nach %LOCALAPPDATA%\Programs\GiroCrab, mit Startmenü-Eintrag und Deinstallation über „Apps &amp; Features“</li>
+<li><strong>Portabel:</strong> ZIP entpacken und girocrab.exe starten</li>
+<li><strong>Updates:</strong> den neuen Installer einfach erneut ausführen</li>
+<li><strong>SmartScreen:</strong> Die Alpha-Pakete sind noch nicht code-signiert. Beim ersten Start „Weitere Informationen“ → „Trotzdem ausführen“ wählen – vorher die SHA-256-Summe mit SHA256SUMS.txt vergleichen</li>
+</ul>
+</div></section>
+<section><div class="wrap">
+<h2>Weiter</h2>
+<div class="links">
+<a href="/#banken">Unterstützte Banken</a>
+<a href="/#sicherheit">Sicherheit &amp; Datenschutz</a>
+<a href="/#faq">Häufige Fragen</a>
+<a href="https://github.com/GiroCrab/GiroCrab/releases">Alle Releases</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="presse.html">Presse</a></div>
+<div>Keine Cookies · kein Tracking · keine externen Ressourcen</div>
+<div>Genannte Marken von Banken und Zahlungsdiensten gehören ihren jeweiligen Inhabern. GiroCrab ist unabhängig von diesen Anbietern.</div>
+</div></footer>
+</body>
+</html>

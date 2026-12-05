@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-<title>GiroCrab – Banking-App für Mac, iPhone, Windows &amp; Linux</title>
+<title>GiroCrab – Banking-App für Mac, iPhone, Windows, Linux &amp; Android</title>
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
-<meta name="description" content="Kostenlose, lokale Banking-App ohne Abo: FinTS/HBCI, PayPal, Trade Republic, MoneyMoney-Import, Überweisungen und Offline-Tresor für macOS, iOS, Windows &amp; Linux.">
+<meta name="description" content="Kostenlose, lokale Banking-App ohne Abo: FinTS/HBCI, PayPal, Trade Republic, MoneyMoney-Import, Überweisungen und Offline-Tresor für macOS, iOS, Windows, Linux &amp; Android.">
 <meta name="robots" content="index, follow">
 <meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://girocrab.de/">
@@ -39,10 +39,10 @@
     {
       "@type": "SoftwareApplication",
       "name": "GiroCrab",
-      "operatingSystem": "macOS 14+, iOS 17+, iPadOS 17+",
+      "operatingSystem": "macOS 14+, iOS 17+, iPadOS 17+, Windows 10/11, Linux, Android 8+",
       "applicationCategory": "FinanceApplication",
-      "softwareVersion": "0.8.5",
-    "dateModified": "2026-11-18",
+      "softwareVersion": "0.9.2",
+      "dateModified": "2026-12-05",
       "license": "https://www.gnu.org/licenses/gpl-3.0.html",
       "url": "https://girocrab.de/",
       "downloadUrl": "https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-macOS-arm64.dmg",
@@ -87,7 +87,7 @@
           "name": "Wo liegen meine Zugangsdaten?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ausschließlich verschlüsselt auf deinem Mac: im SQLCipher-Tresor, dessen Schlüssel im macOS-Schlüsselbund liegt. Es gibt keinen fremden Server, an den Daten gesendet werden."
+            "text": "Ausschließlich verschlüsselt auf deinem Gerät: im SQLCipher-Tresor, dessen Schlüssel im Schlüsselbund des Systems liegt (macOS/iOS-Schlüsselbund, Windows-Anmeldeinformationsverwaltung, Linux Secret Service, Android Keystore). Es gibt keinen fremden Server, an den Daten gesendet werden."
           }
         }
       ]
@@ -102,20 +102,22 @@
 <header><div class="wrap"><a class="brand" href="/"><img src="img/favicon.png" alt="" width="24" height="24">GiroCrab</a>
 <nav><a href="#start">Start</a><a href="#sicherheit">Sicherheit</a><a href="#neu">Neu</a><a href="#features">Features</a><a href="#banken">Banken</a><a href="#mitbauen">Mitbauen</a><a href="#community">Community</a><a href="#faq">FAQ</a><a href="#links">Links</a><a href="presse.html">Presse</a><a href="jump.html">Jump &apos;n&apos; Run</a><a class="gh" href="https://github.com/GiroCrab/GiroCrab" rel="noopener">GitHub<span class="gh-badge">Open Source · GPL-3.0</span></a></nav>
 <div class="mode-switch" role="group" aria-label="Darstellung der Vorschau"><label for="m-light">☀︎ Hell</label><label for="m-dark">☾ Dunkel</label></div></div></header>
+<nav class="platform-nav" aria-label="Plattformen"><div class="wrap"><a href="macos.html">macOS</a><a href="iphone.html">iPhone &amp; iPad</a><a href="windows.html">Windows</a><a href="linux.html">Linux</a><a href="android.html">Android</a></div></nav>
 <main>
 <section class="hero"><div class="wrap">
 <h1 class="reveal d1">GiroCrab</h1>
 <p class="value reveal d1">Deine Finanzen. 100&nbsp;% lokal, verschlüsselt &amp; frei.</p>
-<p class="tagline reveal d2">Native Multibanking- und Finanzsoftware für macOS, iOS, iPadOS und Linux. FinTS 3.0, PSD2, SEPA &amp; offener Datenimport – ohne Cloud-Zwang, Tracking oder Abo (GPLv3).</p>
+<p class="tagline reveal d2">Native Multibanking- und Finanzsoftware für macOS, iPhone &amp; iPad, Windows, Linux und Android. FinTS 3.0, PSD2, SEPA &amp; offener Datenimport – ohne Cloud-Zwang, Tracking oder Abo (GPLv3).</p>
 <div class="cta reveal d3">
 <a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-macOS-arm64.dmg"><img src="img/download-macos.svg" alt="Für macOS laden – v0.9.2 · Apple Silicon (.dmg)" width="260" height="56"></a>
 <a class="cta-btn" href="https://testflight.apple.com/join/KBmvKVpT"><img src="img/download-ios.svg" alt="iOS &amp; iPadOS App – kostenlos via Apple TestFlight" width="260" height="56"></a>
 </div>
-      <div class="cta reveal d3" style="margin-top:12px;">
-<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/girocrab-windows-x86_64-setup.exe" title="Windows x64 Installer (Frühes Alpha-Stadium)"><img src="img/download-windows-alpha.svg" alt="Für Windows laden (Alpha – Frühe Vorschau)" width="260" height="56"></a>
-<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-Android-alpha.apk" title="Android APK (Frühes Alpha-Stadium)"><img src="img/download-android-alpha.svg" alt="Für Android laden (Alpha – Frühe Vorschau)" width="260" height="56"></a>
+<div class="cta cta-gap reveal d3">
+<a class="cta-btn" href="windows.html" title="GiroCrab für Windows (frühes Alpha-Stadium)"><img src="img/download-windows-alpha.svg" alt="GiroCrab für Windows (Alpha – Frühe Vorschau)" width="260" height="56"></a>
+<a class="cta-btn" href="linux.html" title="GiroCrab für Linux (frühes Alpha-Stadium)"><img src="img/download-linux-alpha.svg" alt="GiroCrab für Linux (Alpha – .deb &amp; .flatpak)" width="260" height="56"></a>
+<a class="cta-btn" href="android.html" title="GiroCrab für Android (frühes Alpha-Stadium)"><img src="img/download-android-alpha.svg" alt="GiroCrab für Android (Alpha – Frühe Vorschau)" width="260" height="56"></a>
 </div>
-<p class="reveal d3" style="margin-top:10px;font-size:0.84rem;opacity:0.78;text-align:center;">🧪 <strong>Windows &amp; Android (frühes Alpha-Stadium):</strong> Vorab-Builds zum Ausprobieren (idealerweise im Demo-Modus) – Funktionsumfang noch nicht auf macOS/iOS-Stand.</p>
+<p class="cta-hint reveal d3">🧪 <strong>Windows, Linux &amp; Android (frühes Alpha-Stadium):</strong> Vorab-Builds zum Ausprobieren (idealerweise im Demo-Modus) – Funktionsumfang noch nicht auf macOS/iOS-Stand.</p>
 <div class="brew-pill reveal d3"><span class="brew-label">Homebrew</span><code>brew tap girocrab/tap && brew install --cask girocrab/tap/girocrab</code><button type="button" class="copy-btn" data-copy="brew tap girocrab/tap && brew install --cask girocrab/tap/girocrab" aria-label="Homebrew-Befehl kopieren">Kopieren</button></div>
 <ul class="trust reveal d3"><li>✓ Apple notarisiert</li><li>✓ Automatische Updates</li><li>✓ SQLCipher-verschlüsselt</li><li>✓ Open Source GPLv3</li></ul>
 <div class="showcase-wrap reveal d4">
@@ -125,7 +127,21 @@
 <img class="phone" src="img/screenshots/ios-overview.png" alt="GiroCrab auf dem iPhone – Übersicht mit Demo-Daten" width="552" height="1200">
 </div>
 </div>
-<p class="note">v0.8.5 · macOS 14+ / iOS 17+ · Alle Screenshots zeigen ausschließlich erfundene Demo-Daten.</p>
+<p class="note">v0.9.2 · macOS 14+ / iOS 17+ · Alle Screenshots zeigen ausschließlich erfundene Demo-Daten.</p>
+</div></section>
+<section id="plattformen"><div class="wrap">
+<div class="section-head">
+  <span class="eyebrow">Plattformen</span>
+  <h2>Ein Kern, fünf Plattformen</h2>
+  <p class="section-lead">Alle Apps nutzen denselben Rust-Kern mit verschlüsseltem Tresor – jeweils mit eigener, nativer Oberfläche.</p>
+</div>
+<div class="platform-grid">
+<a class="platform-card" href="macos.html"><div class="thumb"><img src="img/screenshots/overview.png" alt="" width="2200" height="1314" loading="lazy"></div><div class="body"><h3>macOS</h3><p>SwiftUI · Apple Silicon · notarisiert</p><span class="stage stable">Stabil</span></div></a>
+<a class="platform-card" href="iphone.html"><div class="thumb tall"><img src="img/screenshots/ios-overview.png" alt="" width="552" height="1200" loading="lazy"></div><div class="body"><h3>iPhone &amp; iPad</h3><p>SwiftUI · iOS/iPadOS 17+</p><span class="stage">Beta · TestFlight</span></div></a>
+<a class="platform-card" href="windows.html"><div class="thumb"><img src="img/screenshots/windows-overview.png" alt="" width="1600" height="922" loading="lazy"></div><div class="body"><h3>Windows</h3><p>Rust + Slint · Windows 10/11</p><span class="stage">Alpha</span></div></a>
+<a class="platform-card" href="linux.html"><div class="thumb"><img src="img/screenshots/linux-overview.png" alt="" width="1280" height="820" loading="lazy"></div><div class="body"><h3>Linux</h3><p>Qt 6 / QML · .deb &amp; Flatpak</p><span class="stage">Alpha</span></div></a>
+<a class="platform-card" href="android.html"><div class="thumb tall"><img src="img/screenshots/android-transactions.png" alt="" width="540" height="960" loading="lazy"></div><div class="body"><h3>Android</h3><p>Jetpack Compose · Android 8+</p><span class="stage">Alpha</span></div></a>
+</div>
 </div></section>
 <section id="start"><div class="wrap">
 <div class="section-head">
@@ -163,6 +179,7 @@
 </div></section>
 <section id="features"><div class="wrap">
 <h2>Features</h2>
+<p class="section-lead">Gezeigt an der Mac-App – Details je Plattform auf den Seiten für <a href="macos.html">macOS</a>, <a href="iphone.html">iPhone &amp; iPad</a>, <a href="windows.html">Windows</a>, <a href="linux.html">Linux</a> und <a href="android.html">Android</a>.</p>
 <div class="feature">
 <div class="text">
 <h3>Direktes FinTS-Banking &amp; Broker-Anbindung</h3>
@@ -268,8 +285,8 @@
 <section id="technik"><div class="wrap">
 <h2>Technik &amp; Systemanforderungen</h2>
 <div class="grid">
-<div class="card"><h3>Gebaut mit Rust &amp; SwiftUI</h3><p>Der Kern <code>girocrab-core</code> in Rust (Tresor, Regeln, Bank-Konnektoren) ist per UniFFI mit der nativen SwiftUI-Oberfläche verbunden.</p></div>
-<div class="card"><h3>macOS 14 oder neuer</h3><p>Notarisierte Release-Builds gibt es für Apple Silicon (M1–M4). Für Intel-Macs lässt sich GiroCrab direkt aus dem offenen Quellcode bauen.</p></div>
+<div class="card"><h3>Ein Rust-Kern für alle</h3><p>Der Kern <code>girocrab-core</code> in Rust (Tresor, Regeln, Bank-Konnektoren) treibt alle Apps an: SwiftUI auf macOS und iOS, Slint auf Windows, Qt 6/QML auf Linux und Jetpack Compose auf Android.</p></div>
+<div class="card"><h3>Systemanforderungen</h3><p>macOS 14+ (Apple Silicon) · iOS/iPadOS 17+ · Windows 10/11 x64 · Linux (.deb amd64/arm64, Flatpak) · Android 8+. Details auf der jeweiligen <a href="#plattformen">Plattform-Seite</a>.</p></div>
 </div>
 </div></section>
 <section id="faq"><div class="wrap">
@@ -277,7 +294,7 @@
 <details><summary>Unterstützt GiroCrab meine Bank?</summary><p>Banken mit FinTS 3.0 (PIN/TAN) lassen sich grundsätzlich über BLZ und FinTS-URL anbinden. Mit echten Konten getestet sind bisher die in der Tabelle als verifiziert markierten Institute; bei anderen Banken kann es Einschränkungen geben. Die Übersicht findest du im Abschnitt <a href="#banken">Unterstützte Banken &amp; Schnittstellen</a>.</p></details>
 <details><summary>Kann ich vorhandene Daten übernehmen?</summary><p>Ja. GiroCrab kann Umsätze, Kategorien und Notizen aus unterstützten Exportdateien oder Datenbanken einlesen (streng lesend) und prüft dabei auf Dubletten. Eine Vorschau zeigt vor dem Import, was erkannt wurde.</p></details>
 <details><summary>Kostet GiroCrab etwas?</summary><p>Nein. GiroCrab ist 100 % kostenlos und quelloffen (GPL-3.0-or-later), ohne Abo und ohne Werbung.</p></details>
-<details><summary>Wo liegen meine Zugangsdaten?</summary><p>Ausschließlich verschlüsselt auf deinem Mac: im SQLCipher-Tresor, dessen Schlüssel im macOS-Schlüsselbund liegt. Es gibt keinen Server, an den sie gesendet werden.</p></details>
+<details><summary>Wo liegen meine Zugangsdaten?</summary><p>Ausschließlich verschlüsselt auf deinem Gerät: im SQLCipher-Tresor, dessen Schlüssel im Schlüsselbund des Systems liegt (macOS/iOS-Schlüsselbund, Windows-Anmeldeinformationsverwaltung, Linux Secret Service, Android Keystore). Es gibt keinen Server, an den sie gesendet werden.</p></details>
 </div></section>
 <section id="links"><div class="wrap">
 <h2>Links</h2>
