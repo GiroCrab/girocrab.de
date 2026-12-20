@@ -109,7 +109,7 @@
 <p class="value reveal d1">Deine Finanzen. 100&nbsp;% lokal, verschlüsselt &amp; frei.</p>
 <p class="tagline reveal d2">Native Multibanking- und Finanzsoftware für macOS, iPhone &amp; iPad, Windows, Linux und Android. FinTS 3.0, PSD2, SEPA &amp; offener Datenimport – ohne Cloud-Zwang, Tracking oder Abo (GPLv3).</p>
 <div class="cta reveal d3">
-<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-macOS-arm64.dmg"><img src="img/download-macos.svg" alt="Für macOS laden – v0.9.4 · Apple Silicon (.dmg)" width="260" height="56"></a>
+<a class="cta-btn" href="https://github.com/GiroCrab/GiroCrab/releases/latest/download/GiroCrab-macOS-arm64.dmg"><img src="img/download-macos.svg" alt="Für macOS laden – v0.9.3 · Apple Silicon (.dmg)" width="260" height="56"></a>
 <a class="cta-btn" href="https://testflight.apple.com/join/KBmvKVpT"><img src="img/download-ios.svg" alt="iOS &amp; iPadOS App – kostenlos via Apple TestFlight" width="260" height="56"></a>
 </div>
 <div class="cta cta-gap reveal d3">
@@ -167,14 +167,13 @@
 </div></section>
 <section id="neu"><div class="wrap">
 <!-- sync:news:start -->
-<h2>Neu in v0.9.4</h2>
+<h2>Neu in v0.9.3</h2>
 <div class="grid">
-<div class="card"><h3>🔐 Android &amp; Release</h3><p>Die Alpha-APK enthält wieder die eingebaute FinTS-Produktregistrierung. Der Android-Job des Release-Workflows prüft sie an der dort gebauten Debug-APK und bricht ab, wenn sie fehlt; die ausgelieferte, lokal signierte Alpha-APK durchläuft diese Prüfung nicht. Die APK trägt die Version aus dem letzten <code>v*</code>-Tag (Obtainium erkennt Updates) und ist mit einem festen Signaturschlüssel signiert, sodass Updates über die installierte Version funktionieren.</p></div>
-<div class="card"><h3>🏦 Banken &amp; Abruf</h3><p>norisbank-Postfach im Browserfenster mit Downloads in den Tresor (Linux), comdirect zeigt den Empfänger von Lastschriften über die REST-API, PIN oder Secret eines Zugangs werden nur gespeichert, wenn der Tresor es annimmt, HTML-Tags aus den Hinweisen der Empfängerprüfung entfernt.</p></div>
-<div class="card"><h3>💸 Überweisungen</h3><p>Erklärung zum TAN-Abgleich von Betrag und IBAN-Ende unter macOS, Linux und Windows; die Anzeige beim Übermitteln einer Überweisung kehrt ins Hauptfenster zurück; AutoFill überschreibt den Verwendungszweck nicht mehr mit dem Benutzernamen.</p></div>
-<div class="card"><h3>🐧 Linux</h3><p>Kontoinformationen der Kopfleiste ein- und ausblenden, das ausgewählte Konto aus Kopfleiste, Menü und Palette abrufen, Trading 212 wie am Mac einrichten, Buchungen löschen (auch mehrere) und eine neue Kategorie direkt im Kategorisieren-Dialog anlegen.</p></div>
-<div class="card"><h3>🖥️ macOS &amp; Windows</h3><p>Kompakte Buchungszeilen bleiben bei Mehrfachauswahl eingeklappt, Mehrfachauswahl beim Drucken von Umsätzen, Salden in der Seitenleiste umbrechen erst bei Platzmangel; Windows zeigt Aufteilungen und gefilterte Teilbeträge, schützt Aufteilungen beim Kategorisieren und lädt die Summen der gesamten Ansicht aus dem Kern; Tags je Teil einer Splitbuchung.</p></div>
-<div class="card"><h3>📥 Import, Kern &amp; Portal</h3><p>Datenbank-Import mit PDF-Bilanz im Ergebnis, Vorschlägen für Kategorie-Konflikte und Fortschritt der PDF-Prüfung; Startsaldo mit Datum im Druck- und PDF-Bericht; Steuer auf die Vorabpauschale wird als Investition erkannt; SQLite-Seitencache je offenem Tresor auf 16 MiB und Betrag/Währung im Datumsindex beschleunigen große Tresore; der Datenspeicher gelöschter Logins wird nicht mehr parallel entfernt.</p></div>
+<div class="card"><h3>🗑️ Buchungen &amp; Import</h3><p>Buchungen lassen sich löschen, auch mehrere auf einmal; im Kategorisieren-Dialog kann eine neue Kategorie direkt angelegt werden. Der Datenbank-Import zeigt abweichend übernommene Buchungen, und CSV-Importe erkennen weitere Exportformate sowie die IBAN im Kopfblock.</p></div>
+<div class="card"><h3>🏦 Banken &amp; Konnektoren</h3><p>Trading 212 über die offizielle REST-API, Sparkasse-e-Postfach als Fallback beim Kontoauszug-Abruf, Kreditkartenabrechnungen werden am Buchungspaar erkannt (auch bei der comdirect-Visa), Bank-Logos für DKB, Revolut und weitere Banken.</p></div>
+<div class="card"><h3>📈 Depot &amp; Vermögen</h3><p>Ausschüttungen im Depot und unter Vermögen › Wertpapiere, Depot-Ansichten mit Einstandskurs, ISIN-Suche und Sortierung, Tagesveränderung der Scalable-Positionen aus dem Tageskurs sowie Sondertilgungen im Tilgungsplan-Rechner.</p></div>
+<div class="card"><h3>🖥️ macOS &amp; iOS</h3><p>Vor/Zurück-Navigation, Kopfbereich-Schalter und eigenständige Filterzeile, verfügbarer Kreditkartenbetrag in der Kopfzeile, Abruf des ausgewählten Kontos aus der Buchungsliste, Salden und Summen im Druck- und PDF-Bericht je Währung sowie Splitbuchungen im Bericht.</p></div>
+<div class="card"><h3>🐧 Linux, Windows &amp; Android</h3><p>Umsätze aus der Seitenleiste exportieren mit neuen CSV-Optionen, TAN-Verfahren je FinTS-Zugang wählen, Bank-Logos in der Seitenleiste, Cashflow-Balken mit Buchungen und Mehrfachauswahl in Belege &amp; Postbox (Linux).</p></div>
 </div>
 <!-- sync:news:end -->
 </div></section>
